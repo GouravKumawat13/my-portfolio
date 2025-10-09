@@ -36,7 +36,7 @@ export default function App() {
   return (
     <div className="relative w-full h-screen overflow-hidden bg-gradient-to-br from-purple-800 via-indigo-900 to-black text-white">
       <Background3D />
-      <Router>
+      <Router basename={process.env.PUBLIC_URL}>
         <Navbar />
         <Routes>
           <Route path="/" element={<Hero />} />
@@ -48,6 +48,4 @@ export default function App() {
     </div>
   );
 }
-
-
 
